@@ -1,1 +1,1 @@
-dirección web: https://processwire.com/talk/topic/5704-wiremailsmtp/page-3?hl=wiremailsmtp
+Esta es la dirección web para envío de e-mail para instalar en processwire: https://processwire.com/talk/topic/5704-wiremailsmtp/page-3?hl=wiremailsmtp

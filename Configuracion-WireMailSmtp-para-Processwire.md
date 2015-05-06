@@ -9,7 +9,7 @@ Creamos una carpeta clientes.php e incluimos el formulario para envío masivo de
 function sendEmail($to,$from, $subject, $message){
 
               $mail = wireMail();
-              $mail ->to($to)->from($from); // all calls call be chained
+              $mail->to($to)->from($from); // all calls call be chained
               $mail->subject($subject);
               $mail->body($message);
               $mail->send();

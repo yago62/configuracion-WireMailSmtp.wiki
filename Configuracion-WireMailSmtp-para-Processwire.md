@@ -5,7 +5,7 @@ Esta es la dirección web para envío de e-mail para instalar en processwire: ht
 Creamos una carpeta clientes.php e incluimos el formulario para envío masivo de email:
 <?php 
 
-function sendEmail($from, $subject, $message){
+function sendEmail($from,$to, $subject, $message){
 
               $mail = wireMail();
               $mail ->to($to)->from($from); // all calls call be chained

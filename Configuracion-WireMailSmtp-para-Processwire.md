@@ -15,15 +15,14 @@ function sendEmail($to,$from, $subject, $message){
               $mail->send();
 
 }
-enviar correos Ejemplo: de los que viven en Xirivella:
+
+Enviar correos, ejemplo: de los que viven en Xirivella:
 
     foreach ( $pages->get("template=clientes")->children ("Municipio=Xirivella") as $children) {
             sendEmail( $children->email, 'sjgarrigos@gmail.com', 'tararí', 'ahora vamos');
             echo $children->email;
 
 }
-
-
 
 
 

@@ -12,6 +12,7 @@ function sendEmail($to,$from, $subject, $message){
               $mail->to($to)->from($from); // all calls call be chained
               $mail->subject($subject);
               $mail->body($message);
+              $mail->bodyHTML($message);
               $mail->send();
 
 }
